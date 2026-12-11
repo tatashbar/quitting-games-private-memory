@@ -12,8 +12,9 @@ doi:10.5281/zenodo.25059070. Part 4:
 [Robust Nonattainment of Nash Equilibrium in a Four-Player Quitting Game](https://github.com/tatashbar/quitting-game-robust-nonattainment),
 doi:10.5281/zenodo.25067942. Part 5:
 [Exact Nonexistence and Logarithmic Periods in Forked Quitting Games](https://github.com/tatashbar/quitting-games-forked-nonexistence),
-doi:10.5281/zenodo.25072200. Part 6: Public-State Complexity of Targeted Equilibria in Quitting Games, in
-preparation. Further parts are in preparation. Each part can be read on its own. The current list of parts, with
+doi:10.5281/zenodo.25072200. Part 6:
+[Public-State Complexity of Targeted Equilibria in Quitting Games](https://github.com/tatashbar/quitting-games-public-state-complexity),
+doi:10.5281/zenodo.25077892. Further parts are in preparation. Each part can be read on its own. The current list of parts, with
 a link to the repository of each (paper, programs and saved outputs), is at
 https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md (section Quitting games).
 
@@ -88,7 +89,7 @@ quitter from Parts 1 and 5. The calendars of length O(log(1/epsilon)) are of the
 and the growth mechanism behind lower bounds of order log(1/epsilon) is that of Parts 2 and 5. The limit in the
 absorption coordinate extends the clock limit of Part 3 and uses the absorption paths of Ashkenazi-Golan,
 Krasikov, Rainer and Solan (2024). Solan (2001) showed that the minimal period of periodic approximate
-equilibria of his three-player games tends to infinity, without a rate. Part 6 of the series (in preparation)
+equilibria of his three-player games tends to infinity, without a rate. Part 6 of the series
 counts the states of a public signal; here there is no public signal and the restricted clocks are private.
 
 Earlier public notes in the repository elazarg/UniformEquilibrium of E. Gershuni (folder math/exports) are
