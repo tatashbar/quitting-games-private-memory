@@ -1,0 +1,10 @@
+$ python3 check_regret_independently.py
+depth 1: 4 dates, 6 players, largest regret over all players and phases 2.078290603575e-10, attained at (player, date) [(2, 1), (5, 3)]
+  ratio to q^1: 2.078290603575
+depth 2: 6 dates, 6 players, largest regret over all players and phases 2.078290603347e-20, attained at (player, date) [(2, 2), (5, 5)]
+  ratio to q^2: 2.078290603347
+depth 3: 8 dates, 6 players, largest regret over all players and phases 2.078290603139e-30, attained at (player, date) [(2, 3), (5, 7)]
+  ratio to q^3: 2.078290603139
+one-state C2, d = 1/100, bridge 40: 43 dates, 6 players, largest regret over all players and phases 1.305464912879e-01, attained at (player, date) [(2, 1)]
+one-state C2, d = 1/1000, bridge 405: 408 dates, 6 players, largest regret over all players and phases 1.414279618212e-02, attained at (player, date) [(2, 1)]
+PASS

@@ -1,0 +1,4 @@
+$ python3 check_six_player_calendars.py
+period 4 regret 2.0782906035746436e-10 ratio to q^depth 2.0782906035746436 max at (2, 1)
+period 6 regret 2.078290603346537e-20 ratio to q^depth 2.078290603346537 max at (2, 2)
+period 8 regret 2.078290603138708e-30 ratio to q^depth 2.078290603138708 max at (2, 3)

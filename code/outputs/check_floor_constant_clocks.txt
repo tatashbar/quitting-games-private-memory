@@ -1,0 +1,4 @@
+$ python3 check_floor_constant_clocks.py
+PASS literal 64-outcome table; 199 relaxed odds duals; 4 inverse and omission checks
+PASS quantitative anchor inclusion, simultaneous-small exclusion, both hazard branches
+Certified: initial regret is greater than 10^-300 under two literal constant anchor hazards

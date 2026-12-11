@@ -1,0 +1,6 @@
+$ python3 check_seven_player_center.py
+PASS rational M [[-0.5, -104.98109771, 186.93054796, 2.67459938], [0.09415896, -0.5, -0.31221556, 1.54505558], [0.47736525, 1.25589575, -0.5, -3.85999883], [-11.49796574, 15.94377411, 0.04394127, 0.0]]
+mixed paid 0.005941973484968365 retained C masks 3 absent [0.10757528227827155, 0.4575158433960491, 2.48008087644106]
+top-odds cones 317 diffuse determinants 49 min 0.16961324182298038 matching Jacobian determinant -8841.590496387278
+largest forced-coordinate rational dual sum 22.75765019860757
+literal q=10^-150 matching determinant -8841.590496387278 paid dual 42.58611800784144 mixed odds cap 10^20

@@ -1,0 +1,4 @@
+$ python3 check_floor_one_state_clocks.py
+PASS: literal moderate table, eventwise guards, 199 relaxed duals,
+all tag weights, mandatory 1e-10, no-common-zero gap 1e-44,
+constant anchors regret > 1e-300; two general order-one clocks > 1e-350.
