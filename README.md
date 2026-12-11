@@ -16,7 +16,11 @@ doi:10.5281/zenodo.25067942. Part 5:
 [Exact Nonexistence and Logarithmic Periods in Forked Quitting Games](https://github.com/tatashbar/quitting-games-forked-nonexistence),
 doi:10.5281/zenodo.25072200. Part 6:
 [Public-State Complexity of Targeted Equilibria in Quitting Games](https://github.com/tatashbar/quitting-games-public-state-complexity),
-doi:10.5281/zenodo.25077892. Further parts are in preparation. Each part can be read on its own. The current list of parts, with
+doi:10.5281/zenodo.25077892. Part 8:
+[The Rank Boundary for Periodic Equilibrium in Quitting Games](https://github.com/tatashbar/quitting-games-rank-boundary),
+doi:10.5281/zenodo.25080276. Part 9:
+[Joint Quitting in Approximate Equilibria of Quitting Games](https://github.com/tatashbar/quitting-games-joint-quitting),
+doi:10.5281/zenodo.25080673. Further parts are in preparation. Each part can be read on its own. The current list of parts, with
 a link to the repository of each (paper, programs and saved outputs), is at
 https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md (section Quitting games).
 
